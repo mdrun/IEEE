@@ -1,34 +1,34 @@
 <?xml version="1.0" encoding="utf-8"?>
-<style xmlns="http://purl.org/net/xbiblio/csl" version="1.0" default-locale="en-US">
+<style xmlns="http://purl.org/net/xbiblio/csl" version="1.0" class="in-text" default-locale="en-US">
   <info>
     <title>IEEE (no month)</title>
     <id>http://www.zotero.org/styles/ieee-no-month</id>
     <link href="http://www.zotero.org/styles/ieee" rel="template"/>
     <author>
-      <name>Custom GPT</name>
+      <name>Custom revision by ChatGPT</name>
     </author>
     <category citation-format="numeric"/>
     <category field="engineering"/>
     <updated>2025-11-02T00:00:00+00:00</updated>
-    <summary>IEEE style without month, keeping year, volume, and page/article number. Issue optional.</summary>
+    <summary>IEEE style without months, keeping year, volume, and page/article number. Issue optional.</summary>
   </info>
+
   <macro name="issued">
-    <choose>
-      <if variable="issued">
-        <date variable="issued">
-          <date-part name="year"/>
-        </date>
-      </if>
-    </choose>
+    <date variable="issued">
+      <date-part name="year"/>
+    </date>
   </macro>
+
   <macro name="container-title">
     <text variable="container-title" form="short" font-style="italic"/>
   </macro>
+
   <citation collapse="citation-number">
     <layout prefix="[" suffix="]" delimiter=",">
       <text variable="citation-number"/>
     </layout>
   </citation>
+
   <bibliography entry-spacing="0" second-field-align="flush">
     <layout suffix=".">
       <text variable="citation-number" prefix="[" suffix="] "/>
